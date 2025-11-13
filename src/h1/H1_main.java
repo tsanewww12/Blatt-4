@@ -9,7 +9,7 @@ public class H1_main {
 		{
 		
 		case 1:
-			price=price;
+			price=2;
 			System.out.println("Gesamter Preis : " + price + "€");
 			break;
 		case 2:
